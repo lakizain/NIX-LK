@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>NIX LK | Sign In</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="css/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css">
+    <link rel="stylesheet" href="css/nice-select.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <style>
+        .auth-hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(0, 0, 0, .5), rgba(0, 0, 0, .6)), url('img/hero/hero-2.jpg') center/cover no-repeat;
+        }
+
+        .auth-card {
+            background: rgba(255, 255, 255, 0.96);
+            border-radius: 14px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, .25);
+            overflow: hidden;
+        }
+
+        .auth-card .left-banner {
+            background: url('img/banner/banner-2.jpg') center/cover no-repeat;
+            min-height: 100%;
+        }
+
+        .form-control,
+        .nice-select,
+        input[type="email"],
+        input[type="password"] {
+            height: 48px;
+            border-radius: 10px;
+            border: 1px solid #eaeaea;
+        }
+
+        .auth-title {
+            font-weight: 800;
+            letter-spacing: .5px;
+        }
+
+        .btn-auth {
+            height: 48px;
+            border-radius: 10px;
+            padding: 0 20px;
+        }
+
+        .divider {
+            text-align: center;
+            position: relative;
+            margin: 24px 0;
+        }
+
+        .divider span {
+            background: #fff;
+            padding: 0 12px;
+            position: relative;
+            z-index: 2;
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #888;
+            letter-spacing: 1px;
+        }
+
+        .divider:before {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 50%;
+            height: 1px;
+            background: #eee;
+        }
+
+        .social-btn {
+            border: 1px solid #eaeaea;
+            border-radius: 10px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .auth-meta a {
+            color: #111;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3">
+                    <div class="header__logo">
+                        <a href="./index.html" title="NIX LK">NIX LK</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <nav class="header__menu mobile-menu">
+                        <ul>
+                            <li><a href="./index.html">Home</a></li>
+                            <li><a href="./shop.html">Shop</a></li>
+                            <li><a href="#">Pages</a>
+                                <ul class="dropdown">
+                                    <li><a href="./about.html">About Us</a></li>
+                                    <li><a href="./shop-details.html">Shop Details</a></li>
+                                    <li><a href="./shopping-cart.html">Shopping Cart</a></li>
+                                    <li><a href="./checkout.html">Check Out</a></li>
+                                    <li><a href="./blog-details.html">Blog Details</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./blog.html">Blog</a></li>
+                            <li><a href="./contact.html">Contacts</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3 col-md-3">
+                    <div class="header__nav__option">
+                        <a href="#" class="search-switch"><img src="img/icon/search.png" alt=""></a>
+                        <a href="#"><img src="img/icon/heart.png" alt=""></a>
+                        <a href="#"><img src="img/icon/cart.png" alt=""> <span>0</span></a>
+                        <div class="price">LKR 0.00</div>
+                    </div>
+                </div>
+            </div>
+            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+
+    <section class="auth-hero">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="row auth-card" data-aos="fade-up">
+                        <div class="col-lg-6 d-none d-lg-block p-0 left-banner" data-aos="fade-right"></div>
+                        <div class="col-lg-6 p-4 p-md-5 bg-white">
+                            <div class="mb-3">
+                                <span class="badge badge-dark">Welcome back</span>
+                                <h2 class="auth-title mt-2">Sign in to your account</h2>
+                                <p class="text-muted mb-0">Access your orders, wishlist and more.</p>
+                            </div>
+                            <form action="#" class="mt-4">
+                                <div class="form-group">
+                                    <label for="email">Email address</label>
+                                    <input type="email" class="form-control" id="email" placeholder="you@example.com"
+                                        required>
+                                </div>
+                                <div class="form-group">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <label for="password" class="mb-0">Password</label>
+                                        <a href="#" class="small">Forgot password?</a>
+                                    </div>
+                                    <input type="password" class="form-control" id="password" placeholder="••••••••"
+                                        required>
+                                </div>
+                                <div class="form-group form-check">
+                                    <input type="checkbox" class="form-check-input" id="remember">
+                                    <label class="form-check-label" for="remember">Remember me</label>
+                                </div>
+                                <button type="submit" class="site-btn btn-auth w-100">Sign In</button>
+                                <div class="divider"><span>or continue with</span></div>
+                                <div class="row">
+                                    <div class="col-sm-6 mb-3 mb-sm-0">
+                                        <a href="https://accounts.google.com" target="_blank" rel="noopener"
+                                            class="social-btn w-100"><i class="fa fa-google"></i> Google</a>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <a href="https://www.facebook.com" target="_blank" rel="noopener"
+                                            class="social-btn w-100"><i class="fa fa-facebook"></i> Facebook</a>
+                                    </div>
+                                </div>
+                                <p class="auth-meta mt-4 text-center mb-0">Don't have an account? <a href="#">Create
+                                        one</a></p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="footer__copyright__text">
+                        <p>Copyright &copy;
+                            <script>document.write(new Date().getFullYear());</script>
+                            All rights reserved
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="search-model">
+        <div class="h-100 d-flex align-items-center justify-content-center">
+            <div class="search-close-switch">+</div>
+            <form class="search-model-form">
+                <input type="text" id="search-input" placeholder="Search here.....">
+            </form>
+        </div>
+    </div>
+
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.nice-select.min.js"></script>
+    <script src="js/jquery.nicescroll.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.countdown.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/mixitup.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script> AOS.init({ once: true }); </script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
